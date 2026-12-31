@@ -1,8 +1,11 @@
-Alcohol Free 1.0.0
+Alcohol Free 1.0.1
 
-- First release. Alcohol-free days, money kept, units and calories avoided, counted live over a lake that brightens with you.
-- 16 health milestones and a body that lights up as it recovers, built on NHS guidance and published studies.
-- Help with an urge, plans for nights out, a safety check, challenges including Dry January, a diary and patterns.
-- Eight home-screen widgets in four styles, a Quick Settings tile, badges, letters, a share picture and password-locked backups, in eleven languages.
+- Fixes. Widgets added before you've set the app up now say Get started instead of showing a very large number.
+- Dry January, your week and your diary only count days since you started. In Dry January, a toast in the small hours of New Year's Day counts as 31 December.
+- Setup and Your plan keep what you've chosen when you go back and forward, and your start can move to any date.
+- The five-minute guide keeps its place when you look at the ideas.
+- Reminders arrive closer to their time and stay off the lock screen, and an early check-in isn't held back by quiet hours.
+- Drinks you log come off the money kept in every country, and screen readers name every switch.
+- Installs over 1.0.0 and keeps everything.
 
 Needs Android 10 or later.
