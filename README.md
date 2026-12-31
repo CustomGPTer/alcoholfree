@@ -12,7 +12,7 @@
 
 Alcohol Free is a private companion for stopping drinking, taking a break, or cutting down. It counts your alcohol-free days, the money you keep and the units and calories you avoid, over a lake that brightens from night to sunrise as your days add up.
 
-The health steps come from the NHS and published studies, each with its source and how sure the science is. When an urge hits, help is one tap away. A drink never wipes your progress. Everything stays on your phone, encrypted.
+The health steps come from the NHS and published studies, each with its source and how sure the science is. When an urge hits, help is one tap away. A drink never wipes your total. Everything stays on your phone, encrypted.
 
 ### Your progress
 
